@@ -1,0 +1,215 @@
+@charset "UTF-8";
+
+/* --------------------
+   FUENTES
+-------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Nunito:wght@300;400&display=swap');
+
+/* --------------------
+   VARIABLES (colores)
+-------------------- */
+:root {
+  --bg-main: #EFEFEC;
+  --bg-soft: #e1d6c4;
+
+  --text-main: #756e64;
+  --text-strong: #553421;
+  --text-secondary: #846045;
+
+  --accent: #cd968c;
+}
+
+/* --------------------
+   RESET BÁSICO
+-------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* --------------------
+   BASE
+-------------------- */
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  font-family: 'Nunito', sans-serif;
+  font-weight: 300;
+  line-height: 1.6;
+
+  opacity: 0;
+  transition: opacity 0.9s cubic-bezier(0.4, 0.0, 0.2, 1);
+}
+
+/* --------------------
+   TIPOGRAFÍA
+-------------------- */
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  color: var(--text-strong);
+  font-weight: 400;
+}
+
+h1 { font-size: 3rem; }
+h2 { font-size: 2rem; }
+
+p { max-width: 600px; }
+
+/* --------------------
+   LINKS
+-------------------- */
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+a:hover { opacity: 0.7; }
+
+/* --------------------
+   LAYOUT BÁSICO
+-------------------- */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 80px 0;
+}
+
+/* --------------------
+   UTILIDADES
+-------------------- */
+.center { text-align: center; }
+.italic { font-style: italic; }
+
+/* --------------------
+   REVEAL (scroll)
+-------------------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.8s cubic-bezier(0.4, 0.0, 0.2, 1),
+              transform 0.8s cubic-bezier(0.4, 0.0, 0.2, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* --------------------
+   HEADER / MENU
+-------------------- */
+.site-header {
+    width: 100%;
+    background: var(--bg-main);
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px 40px 40px;
+}
+
+/* LOGO */
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    font-style: italic;
+    color: var(--text-strong);
+}
+
+/* MENU */
+.menu {
+    display: flex;
+    gap: 50px;
+}
+
+.menu a {
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.95rem;
+    color: var(--text-main);
+    letter-spacing: 0.08em;
+    text-transform: capitalize;
+    transition: opacity 0.3s ease;
+}
+
+.menu a:hover {
+    opacity: 0.6;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.site-footer {
+  background: var(--bg-soft);
+  padding: 24px 0;
+  margin-top: 80px;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+/* Izquierda */
+.footer-left {
+  max-width: 520px;
+}
+
+.footer-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  font-style: italic;
+  color: var(--text-strong);
+  margin-bottom: 8px;
+}
+
+.footer-text {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+/* Derecha */
+.footer-right {
+  text-align: right;
+}
+
+.footer-contact {
+  font-size: 0.9rem;
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+/* =========================
+   HEADER – RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+  .nav {
+    padding: 12px 16px;    
+    gap: 20px;
+  }
+
+  .logo {
+    font-size: 2rem;     
+  }
+
+  .menu {
+    gap: 14px;          
+  }
+
+  .menu a {
+    font-size: 0.9rem;     
+    letter-spacing: 0.04em;
+  }
+}
+
+
+
+

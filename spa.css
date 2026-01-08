@@ -1,0 +1,90 @@
+@charset "UTF-8";
+/* CSS Document */
+
+
+/* =========================
+   SPA – LAYOUT
+========================= */
+
+
+.section-head {
+  margin-bottom: 40px;
+}
+
+/* =========================
+   SPA –  EXPERIENCIAS
+========================= */
+
+.spa-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+.spa-card {
+  border-radius: 28px;
+  padding: 34px;
+  background: rgba(255,255,255,0.25);
+  border: 1px solid rgba(117,110,100,0.18);
+  transition: transform 0.35s ease, opacity 0.35s ease;
+}
+
+.spa-card:hover {
+  transform: translateY(-4px);
+}
+
+.mini-list {
+  margin-top: 18px;
+  padding-left: 18px;
+}
+
+.mini-list li {
+  margin: 6px 0;
+}
+
+
+/* =========================
+   SPA – PASOS
+========================= */
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.step {
+  border-radius: 28px;
+  padding: 30px;
+  border: 1px solid rgba(117,110,100,0.18);
+  background: rgba(239,239,236,0.4);
+}
+
+.step-num {
+  display: inline-block;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+}
+
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+  .spa-hero-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .spa-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .steps {
+    grid-template-columns: 1fr;
+  }
+}

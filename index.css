@@ -1,0 +1,203 @@
+@charset "UTF-8";
+/* CSS Document */
+
+/* =========================
+   INICIO – HOME
+========================= */
+
+.home-hero {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.home-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 70px;
+  align-items: center;
+}
+
+
+.home-copy {
+  max-width: 520px;
+}
+
+
+.home-logo-img {
+  width: 420px;      
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 14px;
+}
+
+/* TÍTULOS */
+.home-title {
+  font-size: 2.6rem;
+  margin-bottom: 10px;
+}
+
+.home-sub {
+  margin-bottom: 18px;
+  color: var(--text-secondary);
+}
+
+.home-text {
+  margin-top: 10px;
+  max-width: none;
+}
+
+
+.home-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 26px;
+  flex-wrap: wrap;
+}
+
+.home-btn {
+  display: inline-block;
+  padding: 12px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(117,110,100,0.22);
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.home-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.home-btn.primary {
+  background: #553421;
+  color: #EFEFEC;
+  border-color: rgba(85,52,33,0.28);
+}
+
+.home-btn.ghost {
+  background: rgba(225,214,196,0.35);
+  color: #553421;
+}
+
+/* =========================
+   IMAGEN 
+========================= */
+
+.home-media {
+  position: relative;
+}
+
+
+.home-photo {
+  border-radius: 32px;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  border: 1px solid rgba(117,110,100,0.18);
+  background: rgba(239,239,236,0.4);
+  position: relative;
+  z-index: 1;
+}
+
+.home-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* =========================
+   INICIO – TEXTO EDITORIAL
+========================= */
+
+.home-about {
+  margin-top: 120px;    
+  margin-bottom: 100px;
+  text-align: center;
+}
+
+.home-about-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  font-weight: 400;
+  color: var(--text-strong);
+  margin-bottom: 18px;
+}
+
+.home-about-text {
+  max-width: 950px;
+  margin: 0 auto;
+
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--text-strong);
+}
+
+/* =========================
+   HOME – CAROUSEL SLIDER
+========================= */
+
+.home-carousel {
+  margin: 120px 0;
+  overflow: hidden;
+}
+
+.carousel {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.carousel img {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+  border-radius: 32px;
+
+  position: absolute;
+  inset: 0;
+
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+
+.carousel img.active {
+  opacity: 1;
+  position: relative;
+}
+
+
+
+
+/* =========================
+   RESPONSIVE (original)
+========================= */
+
+@media (max-width: 900px) {
+  .home-grid {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+
+  .home-mini-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+@media (max-width: 700px) {
+  .home-carousel {
+    margin-top: 40px;
+    margin-bottom: 80px;
+  }
+
+  .carousel {
+    max-width: 100%;
+    padding: 0 12px; 
+  }
+
+  .carousel img {
+    height: 300px;     
+    border-radius: 22px;
+  }
+}
+

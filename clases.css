@@ -1,0 +1,170 @@
+@charset "UTF-8";
+/* CSS Document */
+
+/* =========================
+   CLASES (EDITORIAL)
+========================= */
+
+.classes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 80px; 
+}
+
+/* TARJETA */
+.class-card {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  border-radius: 32px;
+  overflow: hidden;
+}
+
+/* IMÁGENES */
+.class-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 1.8s ease;
+}
+
+/* HOVER IMÁGENES */
+.img-hover {
+  opacity: 0;
+}
+
+.class-card:hover .img-hover {
+  opacity: 1;
+}
+
+.class-card:hover .img-default {
+  opacity: 0;
+}
+
+
+/* =========================
+   HORARIOS – SCROLL PROGRESS
+========================= */
+
+.schedule-full {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.schedule-full::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #553421;
+  transform: translateX(var(--slide, 100%));
+}
+
+.schedule-content {
+  position: relative;
+  z-index: 1;
+  color: #EFEFEC;
+  padding: 120px 0;
+
+  opacity: 0;
+  transform: translateX(40px);
+}
+
+.schedule-content h2 {
+  color: #EFEFEC;
+  margin-bottom: 40px;
+}
+
+.schedule-list .row {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 18px 0;
+  border-bottom: 1px solid rgba(239, 239, 236, 0.2);
+}
+
+/* =========================
+   CLASES – TARIFAS (CARDS)
+========================= */
+
+.rates {
+  margin-top: 70px; 
+}
+
+.rates .section-head {
+  margin-bottom: 48px;
+}
+
+.rates-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); 
+  gap: 22px;
+}
+
+.rate-card {
+  border-radius: 28px;
+  padding: 30px;
+  background: rgba(255,255,255,0.25);
+  border: 1px solid rgba(117,110,100,0.18);
+
+  display: flex;
+  flex-direction: column;
+  min-height: 220px; 
+}
+
+
+.rate-title {
+  font-family: 'Playfair Display', serif;
+  color: var(--text-strong);
+  font-weight: 400;
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+}
+
+
+.rate-desc {
+  color: var(--text-main);
+  max-width: none;
+  margin-bottom: auto; 
+}
+
+
+.rate-price {
+  margin-top: 18px;
+  font-size: 1.35rem;
+  color: var(--text-secondary);
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1100px) {
+  .rates-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .classes-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 700px) {
+  .rates-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .class-card {
+    aspect-ratio: 3 / 4;   
+    border-radius: 22px;   
+  }
+}
+
+

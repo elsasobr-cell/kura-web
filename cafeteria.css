@@ -1,0 +1,179 @@
+@charset "UTF-8";
+/* CSS Document */
+
+
+/* =========================
+   CAFETERÍA – CARTA
+========================= */
+
+/* Contenedor de las dos cartas */
+.menu-stack {
+  display: grid;
+  gap: 34px;
+}
+
+/* Caja carta */
+.menu-sheet {
+  width: 100%;
+}
+
+.menu-sheet-inner {
+  position: relative;
+  border-radius: 32px;
+
+  background: rgba(255, 255, 255, 0.22);
+  border: 1px solid rgba(117, 110, 100, 0.18);
+
+  padding: 64px;
+  box-shadow: 0 12px 40px rgba(85, 52, 33, 0.06);
+}
+
+/* Cabecera de cada carta */
+.menu-sheet-head {
+  margin-bottom: 40px;
+}
+
+.menu-sheet-head h2 {
+  color: #553421;
+}
+
+.menu-sheet-head p {
+  color: #756e64;
+  max-width: 640px;
+}
+
+/* =========================
+   COLUMNAS
+========================= */
+
+.menu-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  position: relative;
+}
+
+/* Línea vertical central */
+.menu-columns::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(50% - 0.5px);
+  width: 1px;
+  background: rgba(117, 110, 100, 0.16);
+}
+
+/* Columna */
+.menu-col {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Título categoría */
+.menu-col-title {
+  font-size: 1.25rem;
+  margin-bottom: 18px;
+  color: #553421;
+}
+
+/* =========================
+   ITEMS DE CARTA
+========================= */
+
+.menu-item {
+  padding: 18px 0 22px;
+  border-bottom: 1px solid rgba(117, 110, 100, 0.18);
+}
+
+.menu-item-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: baseline;
+}
+
+.menu-item-name {
+  font-family: 'Playfair Display', serif;
+  color: #553421;
+  font-size: 1.12rem;
+}
+
+.menu-item-price {
+  color: #846045;
+  letter-spacing: 0.02em;
+}
+
+/* Descripción */
+.menu-item-desc {
+  margin-top: 8px;
+  max-width: 520px;
+  color: #756e64;
+}
+
+/* Tags */
+.menu-item-tags {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(205, 150, 140, 0.14);
+  border: 1px solid rgba(205, 150, 140, 0.38);
+  color: #553421;
+  font-size: 0.85rem;
+}
+
+/* =========================
+   FOOTER DE CARTA
+========================= */
+
+.menu-sheet-foot {
+  margin-top: 34px;
+  text-align: center;
+}
+
+.menu-sheet-foot p {
+  max-width: none;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  color: #756e64;
+  font-size: 0.95rem;
+  margin-top: 6px;
+}
+
+.menu-foot-line {
+  height: 1px;
+  background: rgba(117,110,100,0.18);
+  margin: 0 auto 14px;
+  width: 72%;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+  .menu-sheet-inner {
+    padding: 34px;
+  }
+
+  .menu-columns {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+
+  .menu-columns::after {
+    display: none;
+  }
+
+  .menu-foot-line {
+    width: 100%;
+  }
+}
